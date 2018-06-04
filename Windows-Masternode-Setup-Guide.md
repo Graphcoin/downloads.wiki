@@ -29,11 +29,11 @@ listen=1
 port=7119
 rpcport=7119`
 
-In the Console Debug window enter "masternode genkey" and copy the result. This is your MASTERNODE PRIVATE KEY.
+In the Console Debug window enter `masternode genkey` and copy the result. This is your MASTERNODE PRIVATE KEY.
 
-Go back to the config file in Notepad and paste your masternode private key after the equals sign of “masternodeprivkey=”. Now save and close the file. Close the wallet by going to File -> Exit. Go to firewall settings and add 7118 in the incoming port list.  Windows firewall -> Advance settings -> Inbound Rules -> NewRule(Right side) -> Port -> 7119
+Go back to the config file in Notepad and paste your masternode private key after the equals sign of `masternodeprivkey=`. Now save and close the file. Close the wallet by going to File -> Exit. Go to firewall settings and add 7118 in the incoming port list.  Windows firewall -> Advance settings -> Inbound Rules -> New Rule(Right side) -> Port -> 7119
 
-Open the Graphcoin Wallet.
+Open your Graphcoin Wallet.
 
 Go to Help -> Debug Console. Enter `masternode start`. You will see the response “Masternode started successfully”.
 
