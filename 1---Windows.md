@@ -8,7 +8,7 @@ In the Console window enter getaccountaddress 0 and copy the result.
 
 This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode.
 
-Pay 5000 DEV exactly into this address. No more, no less.
+Pay 5,000 GRPH exactly into this address. Verify the transaction fees are in addition to your 5,000 GRPH being sent.  The transaction should look something like "5,00
 
 Go to RUN -> %appdata% -> Common Files -> Graphcoin Folder -> Open Wallet Configuration File. Open the file in Note and paste the following two lines.Config file is located as graphcoin.conf
 
