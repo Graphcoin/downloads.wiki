@@ -1,0 +1,1 @@
+https://github.com/Graphcoin/downloads/wiki/Windows
