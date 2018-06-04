@@ -1,1 +1,1 @@
-https://github.com/Graphcoin/downloads/wiki/Windows
+![](https://i.imgur.com/lEyR9Lo.png)
