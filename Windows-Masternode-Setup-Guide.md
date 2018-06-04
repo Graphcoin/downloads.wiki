@@ -18,16 +18,16 @@ Go to RUN -> %appdata% -> Common Files -> Graphcoin Folder -> Open Wallet Config
 
 Paste the following lines in the graphcoin.conf file -
 
-masternode=1
-masternodeprivkey=
-rpcuser=user
-rpcpassword=ytoi0s3xuTqrVrF
-rpcallowip=127.0.0.1
-daemon=1
-server=1
-listen=1
-port=7119
-rpcport=7119
+`masternode=1`
+`masternodeprivkey=`
+`rpcuser=user`
+`rpcpassword=ytoi0s3xuTqrVrF`
+`rpcallowip=127.0.0.1`
+`daemon=1`
+`server=1`
+`listen=1`
+`port=7119`
+`rpcport=7119`
 
 In the Console Debug window enter "masternode genkey" and copy the result. This is your MASTERNODE PRIVATE KEY.
 
