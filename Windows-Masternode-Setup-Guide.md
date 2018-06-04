@@ -37,6 +37,10 @@ Open the Graphcoin Wallet.
 
 Go to Help -> Debug Console. Enter "masternode start". You will see the response “Masternode started successfully”.
 
+
+***
+
+
 Congratulations, your masternode is now running.
 
 Now click the Masternodes menu item.  All masternodes need to be active for a certain amount of blocks before they are recognized by the network and eligible for rewards.
