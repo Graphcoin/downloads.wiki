@@ -6,7 +6,7 @@ Open and Run the Graphcoin wallet.
 
 Go to Help -> Debug Console.
 
-In the Console window enter getaccountaddress 0 and copy the result.
+In the Console window enter `getaccountaddress 0` and copy the result.
 
 This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode.
 
@@ -35,7 +35,7 @@ Go back to the config file in Notepad and paste your masternode private key afte
 
 Open the Graphcoin Wallet.
 
-Go to Help -> Debug Console. Enter "masternode start". You will see the response “Masternode started successfully”.
+Go to Help -> Debug Console. Enter `masternode start`. You will see the response “Masternode started successfully”.
 
 
 ***
