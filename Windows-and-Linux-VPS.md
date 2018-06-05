@@ -109,4 +109,6 @@ You can unlock your GUI wallet for staking if you want. This gives some extra re
 
 ***
 
+**You can set up monitoring for your new masternode here:  https://masternodes.online/monitoring**
+
 For assistance, please swing by our [#masternode-help](https://discord.gg/WaFrPCj) channel on Discord.
