@@ -77,45 +77,34 @@ Download and execute script on VPS:
 `./ubuntu_setup.sh`
 
 
-This process is interactive and takes several minutes. Enter y and press enter when you first setup the server. All dependencies and needed programs will be installed (takes ~10-30 minutes for compilation)
-
-
-
-Enter the the servers IP address (199.247.18.186 in my case) This is the one you configured before and the IP address of the Linux server.
-
-
+Enter your new server's IP address.
 
 Enter masternode key which you configured before in the desktop wallet
 
 If you made an error when typing the interactive stuff: ctrl+c and restart the script!
 
-Part 4
-Controlling the Masternode
+**Controlling the Masternode**
+
 The script from the last step already started the daemon on VPS.
 
-
-To see if everything works type “Deviantd getinfo”
+To see if everything works type `graphcoind getinfo`
 
 You can see the amount of blocks here. Wait till its fully synced till the next step
 
 If sync is finished go to your desktop wallet and start MNs in the masternode tab (unlock wallet before).
 
+The status should be `Masternode is Running` This is the indicator the network acknowledged it. Check below to see if its running on the MN wallets.
 
-
-
-The status should be “Masternode is Running.” now. This is only an indicator that the network acknowledged it. Check below to see if its running on the MN wallets!
-
-See if node is running: “Deviantd masternode status”
-
+To check on your masternode status: `graphcoind masternode status`
 
 If you see this status your node is successfully running and you can close the controller wallet! The not capable reason can be ignored. Its important you see status = 9
 
 Any status that is not 9 means the node is NOT running correctly! If status is 9 you can ignore the error message there!
 
-Part 5
-Adding more Masternodes
-If you want to setup more masternodes just repeat all the steps. Remember that as the port is fixed to 7118 you will need another VPS instance for each node. On the GUI you can just repeat all the steps and add a new line into the masternode.conf. The controller wallet can hold any number of masternodes as its just a remote. The masternodes actually run in the wallets you setup on the linux instances!
+**Adding more Masternodes**
 
-Part 6
-Staking and Masternodes
+If you want to setup more masternodes just repeat all the steps. Remember that as the port is fixed to 7119 you will need another VPS instance for each node. On the GUI you can just repeat all the steps and add a new line into the masternode.conf. The controller wallet can hold any number of masternodes as its just a remote. The masternodes actually run in the wallets you setup on the linux instances!
+
+**Staking and Masternodes**
+
 You can unlock your GUI wallet for staking if you want. This gives some extra rewards but the wallet has to run all the time for that to happen. If you don’t want additional staking rewards you can close the GUI wallet after the MNs are in a running state.
