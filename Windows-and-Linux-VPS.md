@@ -106,3 +106,7 @@ If you want to setup more masternodes just repeat all the steps. Remember that a
 **Staking and Masternodes**
 
 You can unlock your GUI wallet for staking if you want. This gives some extra rewards but the wallet has to run all the time for that to happen. If you don’t want additional staking rewards you can close the GUI wallet after the MNs are in a running state.
+
+***
+
+For assistance, please swing by our [#masternode-help](https://discord.gg/WaFrPCj) channel on Discord.
