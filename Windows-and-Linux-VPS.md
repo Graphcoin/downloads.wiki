@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/lEyR9Lo.png)
 
-**Windows + Cold Control Wallet with Hot Linux VPS Masternode**
+**Sending the 5,000 GRPH Masternode Collateral**
 
 The wallet containing the coins does not have to be exposed and can run on your local computer. It does not have to run all the time and you are not vulnerable to someone hacking your VPS.
 
@@ -14,11 +14,13 @@ Type `getaccountaddress MN1` and press Enter. This is the address your masternod
 
 Send exactly 5,000 coins to the created MN address. Click on `add recipient` to add lines so you can send to all nodes in one transaction.
 
+
 **masternodeprivkey**
 
 Open the debug console and type `masternode genkey` and press enter.
 
 Copy the output key to a notepad for use when you build your VPS server.  The private keys are used for voting and identify you as the real owner so don’t share them.
+
 
 **Getting a VPS**
 
@@ -50,6 +52,7 @@ Enter the masternode key you configured in the desktop wallet.
 
 If you made an error when typing the interactive stuff: `Ctrl+C` and restart the script!
 
+
 **Controlling the Masternode**
 
 The script from the last step already started the daemon on VPS.
@@ -65,6 +68,7 @@ The status should be `Masternode is Running` This is the indicator the network a
 To check on your masternode status: `graphcoind masternode status`
 
 The correct status you should see is `9`.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `9`, find us on [Discord](https://discord.gg/WaFrPCj) and we'll help you troubleshoot.
+
 
 **Back to Windows - masternode.conf**
 
@@ -94,6 +98,7 @@ If you send the coins in one transaction the “txhash” will be the same. If y
 
 Copy the `txhash` and `outputindex` (either 0 or 1) to the config file.  Save the file and restart the wallet.
 
+
 **Start your Masternode**
 
 Verify your MN is shown in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
@@ -102,6 +107,7 @@ Verify your MN is shown in the Masternodes tab of your wallet. If they don’t a
 **Adding more Masternodes**
 
 If you want to setup more masternodes just repeat all the steps. Remember that as the port is fixed to 7119 you will need another VPS instance for each node. On the GUI you can just repeat all the steps and add a new line into the masternode.conf. The controller wallet can hold any number of masternodes as its just a remote. The masternodes actually run in the wallets you setup on the linux instances!
+
 
 **Staking and Masternodes**
 
