@@ -14,36 +14,11 @@ Type `getaccountaddress MN1` and press Enter. This is the address your masternod
 
 Send exactly 5,000 coins to the created MN address. Click on `add recipient` to add lines so you can send to all nodes in one transaction.
 
-Now create (or open) `the masternode.conf` located under %appdata%\Roaming\Graphcoin.
-
-Make sure you have the right extension.
-
-We will now add a Line for each MN with the following Format:
-
-Begin by entering and alias IP:port
-
-Alias: The name of the MN receiving address (we named them MN1, MN2, …)
-
-IP: The static IP of your server (If you don’t have one scroll down to find out where to get one!)
-
-Port: A port the MN will connect to. The port is fixed to 7119 and you need a separate IP (VPS) for each running node!
-
-You cannot have more than one node per IP make sure the port is 7119. If you don’t have a Linux VPS by now please scroll down to “Get a Linux VPS first”
-
 **masternodeprivkey**
 
 Open the debug console and type `masternode genkey` and press enter.
 
-Copy the output key to the config.  The private keys are used for voting and identify you as the real owner so don’t share them.
-
-Next we'll add `txhash` and `outputindex`. Go to the debug console again, type `masternode outputs` and press enter.
-
-If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple will be added. So every masternode has a unique pair of `txhash` and `outputindex`.
-
-Copy the `txhash` and `outputindex` (either 0 or 1) to the config file.  Save the file and restart the wallet.
-
-
-Verify your MN is shown in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
+Copy the output key to a notepad for use when you build your VPS server.  The private keys are used for voting and identify you as the real owner so don’t share them.
 
 **Getting a VPS**
 
@@ -69,7 +44,6 @@ Download and execute script on VPS:
 
 `./ubuntu_setup.sh`
 
-
 Enter your new server's IP address.
 
 Enter the masternode key you configured in the desktop wallet.
@@ -91,6 +65,39 @@ The status should be `Masternode is Running` This is the indicator the network a
 To check on your masternode status: `graphcoind masternode status`
 
 The correct status you should see is `9`.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `9`, find us on [Discord](https://discord.gg/WaFrPCj) and we'll help you troubleshoot.
+
+**Back to Windows - masternode.conf**
+
+Now create (or open) `masternode.conf` located under %appdata%\Roaming\Graphcoin on the Windows machine you're running your cold control wallet on.
+
+We will now add a Line for each MN with the following Format:
+
+Begin by entering and alias IP:port
+
+Alias: The name of the MN receiving address (we named them MN1, MN2, …)
+
+IP: The static IP of your server (If you don’t have one scroll down to find out where to get one!)
+
+Port: A port the MN will connect to. The port is fixed to 7119 and you need a separate IP (VPS) for each running node!
+
+You cannot have more than one node per IP make sure the port is 7119.
+
+**masternodeprivkey**
+
+Add the private key you used earlier for the VPS server.
+
+**txhash and outputindex**
+
+Next we'll add `txhash` and `outputindex`. Go to the debug console again, type `masternode outputs` and press enter.
+
+If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple will be added. So every masternode has a unique pair of `txhash` and `outputindex`.
+
+Copy the `txhash` and `outputindex` (either 0 or 1) to the config file.  Save the file and restart the wallet.
+
+**Start your Masternode**
+
+Verify your MN is shown in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
+
 
 **Adding more Masternodes**
 
