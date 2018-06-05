@@ -20,34 +20,30 @@ Make sure you have the right extension.
 
 We will now add a Line for each MN with the following Format:
 
-*Begin by entering and alias IP:port
+Begin by entering and alias IP:port
 
-*Alias: The name of the MN receiving address (we named them MN1, MN2, …)
+Alias: The name of the MN receiving address (we named them MN1, MN2, …)
 
-*IP: The static IP of your server (If you don’t have one scroll down to find out where to get one!)
+IP: The static IP of your server (If you don’t have one scroll down to find out where to get one!)
 
-*Port: A port the MN will connect to. The port is fixed to 7118 and you need a separate IP (VPS) for each running node!
+Port: A port the MN will connect to. The port is fixed to 7119 and you need a separate IP (VPS) for each running node!
 
-
-
-You cannot have more than one node per IP make sure the port is 7118. If you don’t have a linux VPS by now please scroll down to “Get a Linux VPS first”
+You cannot have more than one node per IP make sure the port is 7119. If you don’t have a Linux VPS by now please scroll down to “Get a Linux VPS first”
 
 Next we get the “masternodeprivkey“.
 
-*Open debug console again, type “masternode genkey” and press enter.
+Open debug console again, type `masternode genkey` and press enter.
+
+Copy the output keys to the config.
+The private keys are used for voting and identify you as the real owner so don’t share them.
+
+Next we will add txhash and outputindex. Go to the debug console again, type `masternode outputs` and press enter.
 
 
-
-*Copy the output keys to the config.
-The private keys are used for voting and identify you as the real owner so don’t share them
-
-Next we will add txhash and outputindex. Go to the debug console again, type “masternode outputs” and press enter.
-
-
-*If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple 
+If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple 
  will be added. So every masternode has a unique pair of txhash and outputindex
 
-*Copy the information to the config file (Make sure you don’t forget the index!)
+Copy the information to the config file (Make sure you don’t forget the index!)
 
 
  _This is what your config should finally look like_
