@@ -34,23 +34,17 @@ Next we get the “masternodeprivkey“.
 
 Open debug console again, type `masternode genkey` and press enter.
 
-Copy the output keys to the config.
-The private keys are used for voting and identify you as the real owner so don’t share them.
+Copy the output keys to the config.  The private keys are used for voting and identify you as the real owner so don’t share them.
 
-Next we will add txhash and outputindex. Go to the debug console again, type `masternode outputs` and press enter.
-
-
-If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple 
- will be added. So every masternode has a unique pair of txhash and outputindex
-
-Copy the information to the config file (Make sure you don’t forget the index!)
+Next we will add `txhash` and `outputindex`. Go to the debug console again, type `masternode outputs` and press enter.
 
 
- _This is what your config should finally look like_
-Save the file and restart the wallet.
+If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple will be added. So every masternode has a unique pair of txhash and outputindex.
+
+Copy the information to the config file (Make sure you don’t forget the index!).  Save the file and restart the wallet.
 
 
-Verify now that your MN are shown in the Masternodes tab. If they don’t appear press the “update”-Button below. It will say “Not in Masternode list” for now.
+Verify your MN is shown in the Masternodes tab of your wallet. If they don’t appear press the “update” button below. It will say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
 
 **Getting a VPS**
 
@@ -62,7 +56,7 @@ Choose **Ubuntu 16.04.4 x64**
 
 Connect to the Server using [PuTTY](https://putty.org/)
 
-You can find username (root) and password in the email Digital Ocean sends you after creating the instance.
+You can find username [root] and password in the email Digital Ocean sends you after creating the instance.
 
 _Note: pasting your clipboard is “right click” in PuTTY_
 
@@ -79,9 +73,9 @@ Download and execute script on VPS:
 
 Enter your new server's IP address.
 
-Enter masternode key which you configured before in the desktop wallet
+Enter the masternode key you configured in the desktop wallet.
 
-If you made an error when typing the interactive stuff: ctrl+c and restart the script!
+If you made an error when typing the interactive stuff: `Ctrl+C` and restart the script!
 
 **Controlling the Masternode**
 
