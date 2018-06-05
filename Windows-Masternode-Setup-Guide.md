@@ -46,3 +46,7 @@ Congratulations, your masternode is now running.
 Now click the Masternodes menu item.  All masternodes need to be active for a certain amount of blocks before they are recognized by the network and eligible for rewards.
 
 **You can set up monitoring for your new masternode here:  https://masternodes.online/monitoring**
+
+***
+
+For assistance, please swing by our [#masternode-help](https://discord.gg/WaFrPCj) channel on Discord.
