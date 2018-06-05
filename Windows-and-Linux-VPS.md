@@ -70,38 +70,33 @@ To check on your masternode status: `graphcoind masternode status`
 The correct status you should see is `9`.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `9`, find us on [Discord](https://discord.gg/WaFrPCj) and we'll help you troubleshoot.
 
 
-**Back to Windows - masternode.conf**
+**Back to Windows - txhash and outputindex**
 
-Now create (or open) `masternode.conf` located under %appdata%\Roaming\Graphcoin on the Windows machine you're running your cold control wallet on.
-
-We will now add a Line for each MN with the following Format:
-
-Begin by entering and alias IP:port
-
-Alias: The name of the MN receiving address (we named them MN1, MN2, …)
-
-IP: The static IP of your server (If you don’t have one scroll down to find out where to get one!)
-
-Port: A port the MN will connect to. The port is fixed to 7119 and you need a separate IP (VPS) for each running node!
-
-You cannot have more than one node per IP make sure the port is 7119.
-
-**masternodeprivkey**
-
-Add the private key you used earlier for the VPS server.
-
-**txhash and outputindex**
-
-Next we'll add `txhash` and `outputindex`. Go to the debug console again, type `masternode outputs` and press enter.
+Next we'll find the `txhash` and `outputindex`. Go to the debug console again, type `masternode outputs` and press enter.
 
 If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple will be added. So every masternode has a unique pair of `txhash` and `outputindex`.
 
-Copy the `txhash` and `outputindex` (either 0 or 1) to the config file.  Save the file and restart the wallet.
+Copy the `txhash` and `outputindex` to a notepad.
+
+
+**Creating the Masternode**
+
+Go to the "Masternodes" tab, and click on the "Create" button at the top.
+
+Create an alias.  This can be anything, i.e. "MN1".
+
+Enter the IP and Port (7119) of your VPS server, i.e. 159.148.2.1:7119
+
+Add your Masternode Private Key you used to set up the VPS server.
+
+Finish with the `txhash` and 
+
+`outputindex` (0 or 1)
 
 
 **Start your Masternode**
 
-Verify your MN is shown in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
+Click the "Start All" button in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
 
 
 **Adding more Masternodes**
