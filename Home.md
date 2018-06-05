@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/S9Jpze0.png)
 
-[Windows](https://github.com/Graphcoin/downloads/wiki/1---Windows)
+[Windows](https://github.com/Graphcoin/downloads/wiki/Windows-Masternode-Setup-Guide)
 
 [Windows + Linux VPS](https://github.com/Graphcoin/downloads/wiki/2-Windows-Linux-VPS)
 
