@@ -110,3 +110,7 @@ port=PORT masternode=1 masternodeaddr=IP:PORT masternodeprivkey=PRIVKEY
 3 - Go to Masternodes tab and switch to the "My Masternodes"
 
 4 –Press "Start All"
+
+***
+
+For assistance, please swing by our [www](#masternode-help) channel on Discord.
