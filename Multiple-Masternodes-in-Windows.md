@@ -113,4 +113,6 @@ port=PORT masternode=1 masternodeaddr=IP:PORT masternodeprivkey=PRIVKEY
 
 ***
 
+**You can set up monitoring for your new masternode here:  https://masternodes.online/monitoring**
+
 For assistance, please swing by our [#masternode-help](https://discord.gg/WaFrPCj) channel on Discord.
