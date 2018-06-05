@@ -97,9 +97,7 @@ The status should be `Masternode is Running` This is the indicator the network a
 
 To check on your masternode status: `graphcoind masternode status`
 
-The correct status you should see is `9`.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `9`, find us on [Discord](https://discord.gg/WaFrPCj)and we'll help you troubleshoot.
-
-Any status that is not 9 means the node is NOT running correctly! If status is 9 you can ignore the error message there!
+The correct status you should see is `9`.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `9`, find us on [Discord](https://discord.gg/WaFrPCj) and we'll help you troubleshoot.
 
 **Adding more Masternodes**
 
