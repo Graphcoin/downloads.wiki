@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/lEyR9Lo.png)
 
-**Controller-Cold-Setup**
+**Windows ÷ Cold Control Wallet with Hot Linux VPS Masternode**
 
 The wallet containing the coins does not have to be exposed and can run on your local computer. It does not have to run all the time and you are not vulnerable to someone hacking your VPS.
 
