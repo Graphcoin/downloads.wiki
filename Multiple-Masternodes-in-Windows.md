@@ -113,4 +113,4 @@ port=PORT masternode=1 masternodeaddr=IP:PORT masternodeprivkey=PRIVKEY
 
 ***
 
-For assistance, please swing by our [https://discord.gg/WaFrPCj](#masternode-help) channel on Discord.
+For assistance, please swing by our [#masternode-help](https://discord.gg/WaFrPCj) channel on Discord.
