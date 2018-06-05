@@ -60,33 +60,21 @@ For the cold wallets you first need a linux VPS. We have a free $100 offer from 
 
 Choose **Ubuntu 16.04.4 x64**
 
-*As Server Size choose the 5$ instance with 1GB Ram. If available you can choose the 2.50$ one if you only want to run only one node on it.
+Connect to the Server using [PuTTY](https://putty.org/)
 
-*Scroll down and give the node a name.
+You can find username (root) and password in the email Digital Ocean sends you after creating the instance.
 
-*After that click “Deploy now” in the overview you should see this:
+_Note: pasting your clipboard is “right click” in PuTTY_
 
+**Automatic server installation and setup**
 
-
-Connect to the Server.
-
-*You will need some SSH tool connect. I use “Royal-TS” to manage several connections at once. It’s a bit harder getting used too but has real value.
-
-*To connect with “putty” a basic tool refer to this link
-
-*You can find username (root) and password when you click on the newly created instance. The installation has to finish before!
-
-*Note: pasting your clipboard is “right click”
-
-Part 3
-Automatic server installation and setup.
 Download and execute script on VPS:
 
-wget https://raw.githubusercontent.com/Realbityoda/Deviant/master/deviant_install.sh
+`wget https://raw.githubusercontent.com/Graphcoin/source/master/script/ubuntu_setup.sh`
 
-chmod 777 deviant_install.sh
+`chmod 777 ubuntu_setup.sh`
 
-./deviant_install.sh
+`./ubuntu_setup.sh`
 
 
 This process is interactive and takes several minutes. Enter y and press enter when you first setup the server. All dependencies and needed programs will be installed (takes ~10-30 minutes for compilation)
