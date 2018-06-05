@@ -2,6 +2,6 @@
 
 [Windows](https://github.com/Graphcoin/downloads/wiki/Windows-Masternode-Setup-Guide)
 
-[Windows + Linux VPS](https://github.com/Graphcoin/downloads/wiki/2-Windows-Linux-VPS)
+[Windows + Linux VPS](https://github.com/Graphcoin/downloads/wiki/Windows-and-Linux-VPS)
 
 [Multiple - Windows](https://github.com/Graphcoin/downloads/wiki/3-Multiple-Windows)
