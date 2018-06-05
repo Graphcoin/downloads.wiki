@@ -31,7 +31,7 @@ GRPH Masternode port: 7119
 
 `echo start Graphcoin-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd`
 
-9 - Move file "startmn1.cmd" from Desktop to the "GraphcoinMN1" folder
+9 - Move file `startmn1.cmd` from Desktop to the `GraphcoinMN1` folder
 
 10 - Repeat the process from step 2 for each masternode you want to created, with changing mn1 to mn2, mn3
 
@@ -55,9 +55,9 @@ GRPH Masternode port: 7119
 
 5 - Wait for 1 confirmation of transaction and go to the Debug console
 
-6 - Run command "masternode genkey" and write down generated key (this is your masternode private key)
+6 - Run command `masternode genkey` and write down generated key (this is your masternode private key)
 
-7 - Run command "masternode outputs" and write down hexnumbers (this is your masternode tx) and digit after ":" (this is tx index)
+7 - Run command `masternode outputs` and write down hexnumbers (this is your masternode tx) and digit after ":" (this is tx index)
 
 You will get 3 output like
 
@@ -79,9 +79,9 @@ You will get 3 output like
 
 15 - Now you can press "Ok"
 
-16 - Repeat process from step 6 for MN2 and MN3. With renaming MN1 to MN2 and MN3 and changing port When you get to step 7 "masternode outputs" in second time you will see 2 lines with txhash and index. You must choose the First line with txhash for MN1 second for MN2 third for MN3.
+16 - Repeat process from step 6 for MN2 and MN3. With renaming MN1 to MN2 and MN3 and changing port When you get to step 7 `masternode outputs` in second time you will see 2 lines with txhash and index. You must choose the First line with txhash for MN1 second for MN2 third for MN3.
 
-17 - Press "Update" and you will see all three masternodes in list with status "Not in the masternode list. "Steps 8-15 creates masternode.conf. You can skip this steps and create it by yourself. It have format:
+17 - Press "Update" and you will see all three masternodes in list with status `Not in the masternode list`. "Steps 8-15 creates `masternode.conf`. You can skip this steps and create it by yourself. It have format:
 
 ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 
@@ -89,15 +89,15 @@ ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 
 1 - Go to "GraphcoinMN1/data" folder
 
-2 - Open "graphcoin.conf" in Notepad
+2 - Open `graphcoin.conf` in Notepad
 
 3 - Type there:
 
-port=PORT masternode=1 masternodeaddr=IP:PORT masternodeprivkey=PRIVKEY
+`port=PORT masternode=1 masternodeaddr=IP:PORT masternodeprivkey=PRIVKEY`
 
 4 - Replace PORT with port for your Masternode 1, IP:PORT with your external white ip and the same port for you Masternode 1
 
-5 - Replace PRIVKEY with masternode private key you generated with "masternode genkey" in controller wallet for Masternode 1
+5 - Replace PRIVKEY with masternode private key you generated with `masternode genkey` in controller wallet for Masternode 1
 
 6 - Save it and repeat process for Masternode 2 and Masternode 3.
 
