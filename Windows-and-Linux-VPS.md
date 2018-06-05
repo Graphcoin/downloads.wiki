@@ -52,20 +52,13 @@ Save the file and restart the wallet.
 
 Verify now that your MN are shown in the Masternodes tab. If they don’t appear press the “update”-Button below. It will say “Not in Masternode list” for now.
 
-Part 2
-Getting a VPS
-For the cold wallets you first need a linux VPS. You can get very cheap ones for 5$ here: https://www.vultr.com/. These can run around 3 different MNs so you can use them for other coins too! The more isolation you have the less likely you are hit big by a server outage so don’t put to many eggs in one basket. After registration you get to the Dashboard. You have to do the first payment with something else then Bitcoin. After the first payment you can pay the servers in BTC.
+**Getting a VPS**
 
-Deploy the server
+For the cold wallets you first need a linux VPS. We have a free $100 offer from [Digital Ocean](https://try.digitalocean.com/performance/?utm_source=facebook&utm_medium=paid_social&utm_campaign=Zammo_US_Paid_Social_LAL_PricePerf).  You can use their $5/month 
 
+![](https://i.imgur.com/bK5YsCp.png)
 
-Hit the plus top right to add new instances
-
-
-
-Choose a region near you. It does not really matter.
-
-*As “Server Type” choose Ubuntu and klick 16.04 (Important don’t take 17.10!)
+Choose **Ubuntu 16.04.4 x64**
 
 *As Server Size choose the 5$ instance with 1GB Ram. If available you can choose the 2.50$ one if you only want to run only one node on it.
 
