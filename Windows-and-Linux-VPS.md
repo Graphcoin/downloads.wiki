@@ -30,21 +30,20 @@ Port: A port the MN will connect to. The port is fixed to 7119 and you need a se
 
 You cannot have more than one node per IP make sure the port is 7119. If you don’t have a Linux VPS by now please scroll down to “Get a Linux VPS first”
 
-Next we get the “masternodeprivkey“.
+**masternodeprivkey**
 
-Open debug console again, type `masternode genkey` and press enter.
+Open the debug console and type `masternode genkey` and press enter.
 
-Copy the output keys to the config.  The private keys are used for voting and identify you as the real owner so don’t share them.
+Copy the output key to the config.  The private keys are used for voting and identify you as the real owner so don’t share them.
 
-Next we will add `txhash` and `outputindex`. Go to the debug console again, type `masternode outputs` and press enter.
+Next we'll add `txhash` and `outputindex`. Go to the debug console again, type `masternode outputs` and press enter.
+
+If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple will be added. So every masternode has a unique pair of `txhash` and `outputindex`.
+
+Copy the `txhash` and `outputindex` (either 0 or 1) to the config file.  Save the file and restart the wallet.
 
 
-If you send the coins in one transaction the “txhash” will be the same. If you add a masternode later, another tuple will be added. So every masternode has a unique pair of txhash and outputindex.
-
-Copy the information to the config file (Make sure you don’t forget the index!).  Save the file and restart the wallet.
-
-
-Verify your MN is shown in the Masternodes tab of your wallet. If they don’t appear press the “update” button below. It will say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
+Verify your MN is shown in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
 
 **Getting a VPS**
 
