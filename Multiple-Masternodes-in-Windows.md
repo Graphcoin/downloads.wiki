@@ -15,21 +15,21 @@ GRPH Masternode port: 7119
 
 1 - Choose the place where you will hold your masternodes dirs (you need 1Gb free space for every masternode)
 
-2 - Create folder "GraphcoinMN1" there
+2 - Create folder `GraphcoinMN1`
 
-3 - Copy file "Graphcoin-qt.exe" in folder "GraphcoinMN1"
+3 - Copy file `Graphcoin-qt.exe` in folder `GraphcoinMN1`
 
-4 - Create in folder "GraphcoinMN1" new folder "data"
+4 - Create in folder `GraphcoinMN1` new folder `data`
 
-5 - Copy file "blk0001.dat" and folder "txleveldb" in created folder "data"
+5 - Copy file `blk0001.dat` and folder `txleveldb` in created folder `data`
 
-6 - Rename "Graphcoin-qt.exe" to the "Graphcoin-mn1.exe"
+6 - Rename `Graphcoin-qt.exe` to the `Graphcoin-mn1.exe`
 
-7 - Press Win+R and type "cmd" and press Enter
+7 - Press Win+R and type `cmd` and press Enter
 
 8 - Now type there:
 
-echo start Graphcoin-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd
+`echo start Graphcoin-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd`
 
 9 - Move file "startmn1.cmd" from Desktop to the "GraphcoinMN1" folder
 
