@@ -14,7 +14,7 @@ Pay exactly 5,000 GRPH to this address. Verify the transaction fees are in addit
 
 **2.  Configure your Masternode**
 
-Go to RUN -> %appdata% -> Common Files -> Graphcoin Folder -> Open Wallet Configuration File "graphcoin.conf" in Notepad.
+Go to RUN -> `[User]/AppData/Roaming/Graphcoin` -> Open Wallet Configuration File "graphcoin.conf" in Notepad.
 
 Paste the following lines in the graphcoin.conf file -
 
@@ -35,12 +35,12 @@ Go back to the config file in Notepad and paste your masternode private key afte
 
 Open your Graphcoin Wallet.
 
-Go to Help -> Debug Console. Enter `masternode start`. You will see the response “Masternode started successfully”.
+Go to Help -> Debug Console. Enter `masternode start`. You will see the response `Masternode started successfully`.
 
 
 Congratulations, your masternode is now running.
 
-Now click the Masternodes menu item.  All masternodes need to be active for a certain amount of blocks before they are recognized by the network and eligible for rewards.
+Now click the Masternodes menu item.  All masternodes need to be active for a certain amount of blocks before they are recognized by the network and eligible for rewards.  I would give it a few hours.
 
 ***
 
