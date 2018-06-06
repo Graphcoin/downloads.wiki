@@ -27,7 +27,7 @@ Go to the debug console and type `masternode outputs` and press enter.
 Copy the `txhash` and `outputindex` ("0" or "1") to a notepad.
 
 
-**Creating the Masternode**
+**4.   Creating the Masternode**
 
 Go to the "Masternodes" tab, and click on the "Create" button at the top.
 
@@ -40,7 +40,7 @@ Add your Masternode Private Key
 Finish with the `txhash` and `outputindex` (0 or 1)
 
 
-**Start your Masternode**
+**5.   Start your Masternode**
 
 Click the "Start All" button in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
 
