@@ -106,7 +106,7 @@ If you want to setup more masternodes just repeat all the steps. Remember that a
 
 **Staking and Masternodes**
 
-You can unlock your GUI wallet for staking if you want. This gives some extra rewards but the wallet has to run all the time for that to happen. If you don’t want additional staking rewards you can close the GUI wallet after the MNs are in a running state.
+In order to stake the coins that are earned from your MN rewards, unlock the wallet and leave it running for at least 24 hours.  The MN rewards will be generated when your control wallet is open OR closed, but staking requires you to leave your wallet on full-time.
 
 ***
 
