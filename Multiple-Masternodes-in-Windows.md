@@ -111,7 +111,7 @@ ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 
 3 - Go to Masternodes tab and switch to the "My Masternodes"
 
-4 –Press "Start All"
+4 – Press "Start All"
 
 
 ***
