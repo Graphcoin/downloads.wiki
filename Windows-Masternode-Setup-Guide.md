@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/aIkTxII.png)
 
-**1.  Make the Masternode Collateral Deposit**
+**STEP 1 : Make the Masternode Collateral Deposit**
 
 Open and Run the Graphcoin wallet.
 
@@ -12,13 +12,13 @@ This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to cre
 
 Pay exactly 5,000 GRPH to this address. Verify the transaction fees are in addition to your 5,000 GRPH being sent.  The transaction should look something like `Total Amount = 5,000.0023 GRPH`
 
-**2.  Create your masternodeprivkey**
+**STEP 2 : Create your masternodeprivkey**
 
 Open the debug console and type `masternode genkey` and press enter.
 
 Copy the key to a notepad for use when you build your masternode.  The private keys are used for voting and identify you as the real owner so don’t share them.
 
-**3.  txhash and outputindex**
+**STEP 3 : txhash and outputindex**
 
 Wait until your 5,000 GRPH transaction has 15 confirmations.
 
@@ -27,7 +27,7 @@ Go to the debug console and type `masternode outputs` and press enter.
 Copy the `txhash` and `outputindex` ("0" or "1") to a notepad.
 
 
-**4.   Creating the Masternode**
+**STEP 4 : Creating the Masternode**
 
 Go to the "Masternodes" tab, and click on the "Create" button at the top.
 
@@ -40,7 +40,7 @@ Add your Masternode Private Key
 Finish with the `txhash` and `outputindex` (0 or 1)
 
 
-**5.   Start your Masternode**
+**STEP 5 : Start your Masternode**
 
 Click the "Start All" button in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
 
