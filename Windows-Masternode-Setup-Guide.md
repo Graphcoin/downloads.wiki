@@ -12,30 +12,37 @@ This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to cre
 
 Pay exactly 5,000 GRPH to this address. Verify the transaction fees are in addition to your 5,000 GRPH being sent.  The transaction should look something like `Total Amount = 5,000.0023 GRPH`
 
-**2.  Configure your Masternode**
+**2.  Create your masternodeprivkey**
 
-Go to RUN -> `[User]/AppData/Roaming/Graphcoin` -> Open Wallet Configuration File "graphcoin.conf" in Notepad.
+Open the debug console and type `masternode genkey` and press enter.
 
-Paste the following lines in the graphcoin.conf file -
+Copy the key to a notepad for use when you build your masternode.  The private keys are used for voting and identify you as the real owner so don’t share them.
 
-`masternode=1
-masternodeprivkey=
-rpcuser=user
-rpcpassword=ytoi0s3xuTqrVrF
-rpcallowip=127.0.0.1
-daemon=1
-server=1
-listen=1
-port=7119
-rpcport=7119`
+**3.  txhash and outputindex**
 
-In the Console Debug window enter `masternode genkey` and copy the result. This is your MASTERNODE PRIVATE KEY.
+Wait until your 5,000 GRPH transaction has 15 confirmations.
 
-Go back to the config file in Notepad and paste your masternode private key after the equals sign of `masternodeprivkey=`. Now save and close the file. Close the wallet by going to File -> Exit. Go to firewall settings and add 7119 in the incoming port list.  Windows firewall -> Advance settings -> Inbound Rules -> New Rule(Right side) -> Port -> 7119
+Go to the debug console and type `masternode outputs` and press enter.
 
-Open your Graphcoin Wallet.
+Copy the `txhash` and `outputindex` ("0" or "1") to a notepad.
 
-Go to Help -> Debug Console. Enter `masternode start`. You will see the response `Masternode started successfully`.
+
+**Creating the Masternode**
+
+Go to the "Masternodes" tab, and click on the "Create" button at the top.
+
+Create an alias.  This can be anything, i.e. "MN1".
+
+Enter the IP and Port (7119) of your VPS server, i.e. 159.148.2.1:7119
+
+Add your Masternode Private Key
+
+Finish with the `txhash` and `outputindex` (0 or 1)
+
+
+**Start your Masternode**
+
+Click the "Start All" button in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
 
 
 Congratulations, your masternode is now running.
