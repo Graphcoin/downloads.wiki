@@ -1,8 +1,7 @@
 ![](https://i.imgur.com/gxNf2j8.png)
 
-**Multiple Masternodes setup Guide**
-
 Step-by-step guide for starting multiple masternodes (3 masternodes in this example)
+
 
 **Requirements**
 
@@ -11,9 +10,10 @@ with static IP with open ports for masternodes.
 
 GRPH Masternode port: 7119
 
-**STEP 1 : Preparing masternodes**
 
-1 - Choose the place where you will hold your masternodes dirs (you need 1Gb free space for every masternode)
+**STEP 1 : Preparing your masternodes**
+
+1 - Choose the place where you will hold your masternode directories (you need 1Gb free space for every masternode)
 
 2 - Create folder `GraphcoinMN1`
 
@@ -41,7 +41,7 @@ GRPH Masternode port: 7119
 
 **STEP 2 : Preparing the controller wallet**
 
-1 - Open your main wallet where you have your coins
+1 - Open your main wallet where you have your GRPH coins
 
 2 - Go to the Receive tab
 
@@ -51,47 +51,48 @@ GRPH Masternode port: 7119
 
 5 - Press the button "New address" and enter "Masternode 3" in Label (do not check "Stealth address")
 
-6 - Send to all this address exactly 5,000 GRPH by one transaction. This can be done by going to Send button and clicking on add recipient two times. And fill all 3 address on pay to and 5,000 as amount.
+6 - Send to each new masternode address exactly 5,000 GRPH with a single transaction.  There will be a nominal transaction fee in addition to the 5,000 GRPH - it'll look something like `5,000.0023 GRPH`.
 
-7 - Wait for 1 confirmation of transaction and go to the Debug console
+7 - Wait for 15 confirmations of the 5,000 GRPH transaction and then go to the Debug console.
 
-8 - Run command `masternode genkey` and write down generated key (this is your masternode private key)
+8 - Type the command `masternode genkey` and write down the generated key (this is your masternode private key).
 
-9 - Run command `masternode outputs` and write down hexnumbers (this is your masternode tx) and digit after ":" (this is tx index)
+9 - Type the command `masternode outputs` and write down the txhash (this is your masternode tx) and digit after ":" (this is the output index, either a "0" or "1").
 
-You will get 3 output like
+You will get 3 outputs that look something like - 
 
-{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0", "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "1", "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "2" }
+`{ "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "0", "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "1", "60835a7d867d335434925c32f38902268e131e99a5821557d3e77f8ca3829fd8" : "2" }`
 
-10 - Go to Masternodes tab and switch to the "My Masternodes"
+10 - Go to the Masternodes tab and switch to the "My Masternodes" section
 
-11 - Press button "Create"
+11 - Press the "Create" button 
 
 12 - Enter "Alias" - "MN1" (do not use spaces and special charatcers)
 
-13 - Enter "Address" - "YOUREXTERNALIP:PORT" (your external white ip and port for masternode)
+13 - Enter "Address" - "YOUREXTERNALIP:PORT" (your external ip and port 7119 for the masternode)
 
-14 - Enter "Privkey" - masternode private key you generated with "masternode genkey"
+14 - Enter "Privkey" - masternode private key you generated with `masternode genkey`
 
-15 - Enter "TxHash" - masternode tx from "masternode outputs" command
+15 - Enter "TxHash" - masternode tx from the `masternode outputs` command
 
-16 - Enter "Output Index" - tx index from "masternode outputs" command
+16 - Enter "Output Index" - outputindex from the `masternode outputs` command (either "0" or "1")
 
-17 - Now you can press "Ok"
+17 - Press "Ok"
 
-18 - Repeat process from step 6 for MN2 and MN3. With renaming MN1 to MN2 and MN3 and changing port When you get to step 7 `masternode outputs` in second time you will see 2 lines with txhash and index. You must choose the First line with txhash for MN1 second for MN2 third for MN3.
+18 - Repeat the process from step 6 for MN2 and MN3 renaming MN1 to MN2 and MN3 and changing port When you get to step 7 `masternode outputs` in second time you will see 2 lines with txhash and index. You must choose the First line with txhash for MN1 second for MN2 third for MN3.
 
-19 - Press "Update" and you will see all three masternodes in list with status `Not in the masternode list`. "Steps 8-15 creates `masternode.conf`. You can skip this steps and create it by yourself. It have format:
+19 - Press "Update" and you will see all three masternodes in the list with status `Not in the masternode list`. Steps 8-18 creates `masternode.conf`. You can skip this steps and create it by yourself. The contents of the conf file look like - 
 
 ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 
-**STEP 3 : Configuring masternodes**
+
+**STEP 3 : Configuring your masternodes**
 
 1 - Go to "GraphcoinMN1/data" folder
 
 2 - Open `graphcoin.conf` in Notepad
 
-3 - Type there:
+3 - Type:
 
 `port=PORT masternode=1 masternodeaddr=IP:PORT masternodeprivkey=PRIVKEY`
 
@@ -100,6 +101,7 @@ ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 5 - Replace PRIVKEY with masternode private key you generated with `masternode genkey` in controller wallet for Masternode 1
 
 6 - Save it and repeat process for Masternode 2 and Masternode 3.
+
 
 **STEP 4 : Starting masternodes**
 
@@ -110,6 +112,7 @@ ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 3 - Go to Masternodes tab and switch to the "My Masternodes"
 
 4 –Press "Start All"
+
 
 ***
 
