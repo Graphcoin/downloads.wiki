@@ -11,7 +11,7 @@ with static IP with open ports for masternodes.
 GRPH Masternode port: 7119
 
 
-**STEP 1 : Preparing your masternodes**
+**1 : Preparing your masternodes**
 
 1 - Choose the place where you will hold your masternode directories (you need 1Gb free space for every masternode)
 
@@ -39,7 +39,7 @@ GRPH Masternode port: 7119
 
 12 - You can exit from each running masternode wallet
 
-**STEP 2 : Preparing the controller wallet**
+**2 : Preparing the controller wallet**
 
 1 - Open your main wallet where you have your GRPH coins
 
@@ -86,7 +86,7 @@ You will get 3 outputs that look something like -
 ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 
 
-**STEP 3 : Configuring your masternodes**
+**3 : Configuring your masternodes**
 
 1 - Go to "GraphcoinMN1/data" folder
 
@@ -103,7 +103,7 @@ ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 6 - Save it and repeat process for Masternode 2 and Masternode 3.
 
 
-**STEP 4 : Starting masternodes**
+**4 : Starting masternodes**
 
 1 - Now you can restart all your masternodes by executing the file "startmn1.cmd", "startmn2.cmd" and "startmn3.cmd"
 
