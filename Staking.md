@@ -16,3 +16,6 @@ STEP 4 : Confirm the coin input separations by going to "Preferences -> Display 
 
 You should now see four different Labels with 100 GRPH under each Label.  This approach will allow your group of coins to come up more often in the staking rounds which will lead to more rewards per day.  You only need to do this in the very beginning, and if you have more than 200 GRPH to stake.  The wallet will self-balance the coin inputs as the rewards come in, and you can simply leave the wallet open while you sit back and enjoy your passive income!
 
+***
+
+For assistance, please swing by our [#staking-help](https://discord.gg/MxpYB2t) channel on Discord.
