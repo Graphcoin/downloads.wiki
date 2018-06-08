@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/RsDGSsA.png)
 
-We have recommended best practices for staking GRPH, but this approach applies to most Proof-of-Stake coins.
+We have recommended best practices for staking GRPH, but this approach also applies to most Proof-of-Stake coins.
 
 If you have more than 200 GRPH to stake - 
 
