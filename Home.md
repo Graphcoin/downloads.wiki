@@ -10,4 +10,4 @@
 
 ![](https://i.imgur.com/qU43JBz.png)
 
-Recommended Best Practices
+[Recommended Best Practices](https://github.com/Graphcoin/downloads/wiki/Staking)
