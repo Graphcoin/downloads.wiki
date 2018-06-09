@@ -67,7 +67,7 @@ The status should be `Masternode is Running` This is the indicator the network a
 
 To check on your masternode status: `graphcoind masternode status`
 
-The correct status you should see is `9`.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `9`, find us on [Discord](https://discord.gg/WaFrPCj) and we'll help you troubleshoot.
+The correct status you should see is `9`.  Status `2` means the masternode is still syncing to the blockchain.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `9`, find us on [Discord](https://discord.gg/WaFrPCj) and we'll help you troubleshoot.
 
 
 **STEP 4 : Back to Windows - txhash and outputindex**
