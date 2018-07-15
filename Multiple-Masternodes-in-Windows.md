@@ -1,4 +1,4 @@
-![](https://i.imgur.com/gxNf2j8.png)
+![](https://i.imgur.com/QmNo54Y.png)
 
 Step-by-step guide for starting multiple masternodes (3 masternodes in this example)
 
@@ -8,7 +8,7 @@ Step-by-step guide for starting multiple masternodes (3 masternodes in this exam
 Graphcoin wallet running on your local computer with at least 5,000 GRPH for every masternode
 with static IP with open ports for masternodes.
 
-GRPH Masternode port: 7119
+GRPH Masternode port: 22629
 
 
 **STEP 1 : Preparing your masternodes**
@@ -21,7 +21,7 @@ GRPH Masternode port: 7119
 
 4 - Create in folder `GraphcoinMN1` new folder `data`
 
-5 - Copy file `blk0001.dat` and folder `txleveldb` in created folder `data`
+5 - Copy file in blocks -> `blk0001.dat` and folder `database` in created folder `data`
 
 6 - Rename `Graphcoin-qt.exe` to the `Graphcoin-mn1.exe`
 
@@ -69,7 +69,7 @@ You will get 3 outputs that look something like -
 
 12 - Enter "Alias" - "MN1" (do not use spaces and special charatcers)
 
-13 - Enter "Address" - "YOUREXTERNALIP:PORT" (your external ip and port 7119 for the masternode)
+13 - Enter "Address" - "YOUREXTERNALIP:PORT" (your external ip and port 22629 for the masternode)
 
 14 - Enter "Privkey" - masternode private key you generated with `masternode genkey`
 
@@ -109,7 +109,7 @@ ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 
 2 - Go to controller wallet, check that your coins in Masternode 1, 2 and 3 addresses have at least 15 confirmations.
 
-3 - Go to Masternodes tab and switch to the "My Masternodes"
+3 - Go to Masternodes
 
 4 – Press "Start All"
 
@@ -118,4 +118,4 @@ ALIAS IP:PORT PRIVKEY TXHASH OUTPUTINDEX One line - one masternode config
 
 **You can set up monitoring for your new masternode here:  https://masternodes.online/monitoring**
 
-For assistance, please swing by our [#masternode-help](https://discord.gg/WaFrPCj) channel on Discord.
+For assistance, please swing by our [#masternodes](https://discord.gg/WaFrPCj) channel on Discord.
