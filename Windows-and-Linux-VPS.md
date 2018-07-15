@@ -55,17 +55,11 @@ If you made an error when typing the interactive stuff: `Ctrl+C` and restart the
 
 **Controlling the Masternode**
 
-The script from the last step already started the daemon on VPS.
-
-To see if everything works type `graphcoind getinfo`
-
-You can see the amount of blocks here. Wait till its fully synced till the next step
-
-If sync is finished go to your desktop wallet and start MNs in the masternode tab (unlock wallet before).
-
-The status should be `Masternode successfully started` This is the indicator the network acknowledged it. Check below to see if its running on the MN wallets.
+The script from the last step already started the daemon on your VPS.
 
 To check on your masternode status: `./graphcoin-cli masternode status`
+
+The status should be `Masternode successfully started`. This is the indicator the network acknowledged it. Check below to see if its running on the MN wallets.
 
 The correct status you should see is `4`.  Status `2`or `8` means the masternode is still syncing to the blockchain.  If you see anything else, allow it to run for an hour, and check back.  If you still see a status that's not `4`, find us on [Discord](https://discord.gg/WaFrPCj) and we'll help you troubleshoot.
 
