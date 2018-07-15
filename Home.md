@@ -8,6 +8,6 @@
 
 
 
-![](https://i.imgur.com/qU43JBz.png)
+![](https://i.imgur.com/vPY6CVX.png)
 
 [Recommended Best Practices](https://github.com/Graphcoin/downloads/wiki/Staking)
