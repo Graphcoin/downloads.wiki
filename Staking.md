@@ -1,4 +1,4 @@
-![](https://i.imgur.com/RsDGSsA.png)
+![](https://i.imgur.com/PqT6AQH.png)
 
 We have recommended best practices for staking GRPH, but this approach also applies to most Proof-of-Stake coins.
 
