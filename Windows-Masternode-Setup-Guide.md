@@ -4,7 +4,7 @@
 
 Open and Run the Graphcoin wallet.
 
-Go to Help -> Debug Console.
+Go to Tools -> Debug Console.
 
 In the Console window enter `getaccountaddress 0` and copy the result.
 
@@ -29,28 +29,31 @@ Copy the `txhash` and `outputindex` ("0" or "1") to a notepad.
 
 **STEP 4 : Creating the Masternode**
 
-Go to the "Masternodes" tab, and click on the "Create" button at the top.
+Go to Tools -> "Open Masternode Configuration File"
 
-Create an alias.  This can be anything, i.e. "MN1".
+Create an alias. This can be anything, i.e. "MN1".
 
-Enter the IP and Port (7119) of your Windows machine, i.e. 159.148.2.1:7119
+Enter the IP and Port (22629) of your VPS server, i.e. 159.148.2.1:22629
 
-Add your Masternode Private Key
+Add your Masternode Private Key you used to set up the VPS server.
 
-Finish with the `txhash` and `outputindex` (0 or 1)
+Finish with the txhash and
+
+outputindex (0 or 1)
+
+Example: MN1 159.148.2.1:22629 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84c84f87eaa86e4e56834c92927a07f9e18718810b92e0d0324456a67c 0
+
+Once you've added the new line containing your masternode information, save the notepad file and restart your wallet.
 
 
 **STEP 5 : Start your Masternode**
 
-Click the "Start All" button in the Masternodes tab of your wallet. If they don’t appear press the "start all" or “update” button below. The status may say “Not in Masternode list” for a few hours until the network validates your MN and propagates the updates to the list.
-
+Click the "Masternodes" button, select your new masternode and click the "Start alias" button. The status should now say "ENABLED". You will start receiving MN rewards once your masternode information has fully propagated the masternode list which should take a few hours. If it's been more than a day, your status says ENABLED but you still haven't received any rewards, please visit us in Discord for Tech Support.
 
 Congratulations, your masternode is now running.
-
-Now click the Masternodes menu item.  All masternodes need to be active for a certain amount of blocks before they are recognized by the network and eligible for rewards.  I would give it a few hours.
 
 ***
 
 **You can set up monitoring for your new masternode here:  https://masternodes.online/monitoring**
 
-For assistance, please swing by our [#masternode-help](https://discord.gg/WaFrPCj) channel on Discord.
+For assistance, please swing by our [#masternodes](https://discord.gg/WaFrPCj) channel on Discord.
