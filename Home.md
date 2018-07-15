@@ -1,4 +1,4 @@
-![](https://imgur.com/GV6LSrL)
+![](https://i.imgur.com/GV6LSrL.png)
 
 [Windows](https://github.com/Graphcoin/downloads/wiki/Windows-Masternode-Setup-Guide)
 
