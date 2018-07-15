@@ -33,9 +33,9 @@ Go to Tools -> "Open Masternode Configuration File"
 
 Create an alias. This can be anything, i.e. "MN1".
 
-Enter the IP and Port (22629) of your VPS server, i.e. 159.148.2.1:22629
+Enter the IP and Port (22629) of your Windows machine, i.e. 159.148.2.1:22629
 
-Add your Masternode Private Key you used to set up the VPS server.
+Add your Masternode Private Key.
 
 Finish with the txhash and
 
