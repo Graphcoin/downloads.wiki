@@ -1,4 +1,4 @@
-![](https://i.imgur.com/lEyR9Lo.png)
+![](https://i.imgur.com/r6oJ4iX.png)
 
 **STEP 1 : Send the 5,000 GRPH Masternode Collateral**
 
