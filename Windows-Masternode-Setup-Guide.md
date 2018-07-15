@@ -1,4 +1,4 @@
-![](https://i.imgur.com/aIkTxII.png)
+![](https://i.imgur.com/eMPaLgM.png)
 
 **STEP 1 : Make the Masternode Collateral Deposit**
 
