@@ -40,7 +40,7 @@ _Note: pasting your clipboard is “right click” in PuTTY_
 
 Download and execute script on VPS:
 
-`wget https://github.com/Graphcoin/source/tree/master/contrib/ubuntu_setup.sh`
+`https://github.com/Graphcoin/source/raw/master/contrib/ubuntu_setup.sh`
 
 `chmod 777 ubuntu_setup.sh`
 
