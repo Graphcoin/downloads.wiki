@@ -1,4 +1,4 @@
-![](https://i.imgur.com/KDmDpVO.png)
+![](https://i.imgur.com/FjRErUk.png)
 
 Our partner MYCE™ has provided our community with an easy way to set up and host your masternode!  You can pay for the VPS hosting service using your Graphcoin and set up alerts for rewards and other important information.  The process is driven using Telegram™.
 
