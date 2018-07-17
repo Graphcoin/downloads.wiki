@@ -57,7 +57,7 @@ If you made an error when typing the interactive stuff: `Ctrl+C` and restart the
 
 The script from the last step already started the daemon on your VPS.
 
-To check on your masternode status: `graphcoin-cli masternode status`
+To check on your masternode status: `./graphcoin-cli masternode status`
 
 The status should be `Masternode successfully started`. This is the indicator the network acknowledged it. Check below to see if its running on the MN wallets.
 
