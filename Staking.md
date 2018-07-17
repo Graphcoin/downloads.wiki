@@ -6,7 +6,7 @@ If you have more than 200 GRPH to stake -
 
 **STEP 1 : Download the GRPH wallet**  
 
-The wallet has staking enabled by default.  You can verify this by going to "Help -> Debug window -> Console -> and type `getstakinginfo`.  You should see `"enabled" : true,` as a result.
+The wallet has staking enabled by default.  You can verify this by going to "Help -> Debug window -> Console -> and type `getstakingstatus`.  You should see `"enabled" : true,` as a result.
 
 **STEP 2 : Create your staking addresses**
 
