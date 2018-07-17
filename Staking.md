@@ -10,7 +10,7 @@ The wallet has staking enabled by default.  You can verify this by going to Tool
 
 **STEP 2 : Create your staking addresses**
 
-Under the "Receive" menu, click on the "New Address" button at the bottom of the wallet.  Create a new address for every 100 GRPH you have.
+Under the "File" menu, click on "Receiving addresses...".  Create a new address for every 100 GRPH you have.
 
 i.e. I have 400 to stake, I'm going to create new addresses with the "Label" STK1, STK2, STK3, STK4.
 
@@ -20,7 +20,7 @@ You will have the same total amount in your wallet, but the "coin inputs" will b
 
 **STEP 4 : Confirm the coin input separations**
 
-Go to "Preferences -> Display -> Display coin control features -> ENABLE".  Then go back to your wallet, select the "Send" menu option, click on the "Inputs..." button at the top of the wallet, and select "List mode".
+Go to "Settings -> Options -> Wallet -> Enable coin control features -> CHECK.  Then go back to your wallet, select the "Send" menu option, click on the "Open Coin Control" button at the top of the wallet, and select "List mode".
 
 
 You should now see four different Labels with 100 GRPH under each Label.  This approach will allow your group of coins to come up more often in the staking rounds which will lead to more rewards per day.  You only need to do this in the very beginning, and if you have more than 200 GRPH to stake.  The wallet will self-balance the coin inputs as the rewards come in, and you can simply leave the wallet open while you sit back and enjoy your passive income!
