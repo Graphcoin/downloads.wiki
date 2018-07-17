@@ -9,6 +9,7 @@
 [Easy Setup powered by MYCE™](/Graphcoin/downloads/wiki/Easy-Setup-powered-by-MYCE™)
 
 
+
 ![](https://i.imgur.com/vPY6CVX.png)
 
 [Recommended Best Practices](https://github.com/Graphcoin/downloads/wiki/Staking)
