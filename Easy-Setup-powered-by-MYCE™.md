@@ -4,7 +4,7 @@ Our partner MYCE™ has provided our community with an easy way to set up and ho
 
 **STEP 1 : Purchase 5,000 GRPH**  
 
-GRPH is available at [Crypto-Bridge](https://wallet.crypto-bridge.org/market/BRIDGE.GRPH_BRIDGE.BTC).  [Download our wallet](github.com/graphcoin/downloads) and sync it to the blockchain so you can withdraw your GRPH from the exchange.
+GRPH is available at [Crypto-Bridge](https://wallet.crypto-bridge.org/market/BRIDGE.GRPH_BRIDGE.BTC).  [Download our wallet](/downloads) and sync it to the blockchain so you can withdraw your GRPH from the exchange.
 
 **STEP 2 : Download and create a user profile on Telegram**
 
