@@ -2,28 +2,20 @@
 
 We have recommended best practices for staking GRPH, but this approach also applies to most Proof-of-Stake coins.
 
-If you have more than 200 GRPH to stake - 
-
 **STEP 1 : Download the GRPH wallet**  
 
 The wallet has staking enabled by default.  You can verify this by going to Tools -> Debug Console -> and type `getstakingstatus`.  You should see `"staking status": true` as a result.
 
-**STEP 2 : Create your staking addresses**
+**STEP 2 : Create your staking address**
 
-Under the "File" menu, click on "Receiving addresses...".  Create a new address for every 100 GRPH you have.
+Under the "File" menu, click on "Receiving addresses...".  Create a new address for staking.
 
-i.e. I have 400 to stake, I'm going to create new addresses with the "Label" STK1, STK2, STK3, STK4.
+**STEP 3 : Configure Staking Split Threshold**
 
-**STEP 3 : Send Exactly 100 GRPH to each of the new STK addresses**
-
-You will have the same total amount in your wallet, but the "coin inputs" will be divided and have their own confirmation number.
-
-**STEP 4 : Confirm the coin input separations**
-
-Go to "Settings -> Options -> Wallet -> Enable coin control features -> CHECK.  Then go back to your wallet, select the "Send" menu option, click on the "Open Coin Control" button at the top of the wallet, and select "List mode".
+Under "Tools -> Debug Console" type `setstakesplitthreshold 100`
 
 
-You should now see four different Labels with 100 GRPH under each Label.  This approach will allow your group of coins to come up more often in the staking rounds which will lead to more rewards per day.  You only need to do this in the very beginning, and if you have more than 200 GRPH to stake.  The wallet will self-balance the coin inputs as the rewards come in, and you can simply leave the wallet open and running to continue staking.
+You should now see your coin inputs split with 100 GRPH under each input. This approach will allow your group of coins to come up more often in the staking rounds which will lead to more rewards per day. The wallet will self-balance the coin inputs as the rewards come in, and you can simply leave the wallet open and running to continue staking.
 
 ***
 
