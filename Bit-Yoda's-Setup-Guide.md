@@ -1,6 +1,6 @@
 ![Graph-Logo](https://raw.githubusercontent.com/Graphcoin/assets/master/graphcoinbannerad_WHITE.png)
-# GraphCoin Masternode Setup Guide (Ubuntu 16.04)
-This guide will assist you in setting up a GraphCoin Masternode on a Linux Server running Ubuntu 16.04. (Use at your own risk)
+# Graphcoin Masternode Setup Guide (Ubuntu 16.04)
+This guide will assist you in setting up a Graphcoin Masternode on a Linux Server running Ubuntu 16.04. (Use at your own risk)
 
 If you require further assistance contact the support team @ [Discord](https://discord.gg/BdYdqyA)
 ***
