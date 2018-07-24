@@ -6,7 +6,7 @@
 
 [Easy Setup powered by MYCE™](/Graphcoin/downloads/wiki/Easy-Setup-powered-by-MYCE™)
 
-[Single MN in Windows](https://github.com/Graphcoin/downloads/wiki/Windows-Masternode-Setup-Guide)
+[Single Masternode in Windows](https://github.com/Graphcoin/downloads/wiki/Windows-Masternode-Setup-Guide)
 
 [Multiple Masternodes in Windows](https://github.com/Graphcoin/downloads/wiki/Multiple-Masternodes-in-Windows)
 
