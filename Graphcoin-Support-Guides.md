@@ -2,7 +2,7 @@
 
 [Windows](https://github.com/Graphcoin/downloads/wiki/Windows-Masternode-Setup-Guide)
 
-[Windows + Linux VPS](https://github.com/Graphcoin/downloads/wiki/Bit-Yoda's-Masternode-Setup-Guide)
+[Windows + Linux VPS by Bit Yoda](https://github.com/Graphcoin/downloads/wiki/Bit-Yoda's-Masternode-Setup-Guide)
 
 [Multiple Masternodes in Windows](https://github.com/Graphcoin/downloads/wiki/Multiple-Masternodes-in-Windows)
 
