@@ -6,7 +6,7 @@ Step-by-step guide for starting multiple masternodes (3 masternodes in this exam
 **Requirements**
 
 Graphcoin wallet running on your local computer with at least 5,000 GRPH for every masternode
-with static IP with open ports for masternodes.
+with static IP with open ports for masternodes.  Disable staking by typing `staking=0` in your graphcoin.conf files for each MN directory.
 
 GRPH Masternode port: 22629
 
