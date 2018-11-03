@@ -124,7 +124,7 @@ If you require further assistance contact the support team @ [Discord](https://d
 ## Section D: Preparing the Local wallet
 
 ***Step 1***
-* Download and install the graphcoin wallet [here](https://graphcoin.net/)
+* Download and install the graphcoin wallet [here](https://graphcoin.net/) and disable staking by typing `enablestaking=0` in your graphcoin.conf file in the main Graphcoin directory.
 ***
 
 ***Step 2***
