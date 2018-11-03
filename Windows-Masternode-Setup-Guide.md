@@ -4,6 +4,8 @@
 
 Open and Run the Graphcoin wallet.
 
+Disable staking by typing `staking=0` in your graphcoin.conf file in the main GraphcoinCore directory.
+
 Go to Tools -> Debug Console.
 
 In the Console window enter `getaccountaddress 0` and copy the result.
